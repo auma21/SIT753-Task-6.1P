@@ -7,7 +7,7 @@ pipeline {
     environment {
         DIRECTORY_PATH         = 'src'                     // Path to the application source code directory
         TESTING_ENVIRONMENT    = 'SIT753_Testing'          // Identifier/name for the staging/testing environment
-        PRODUCTION_ENVIRONMENT = 'Babs_Ajai_Production'    // Identifier/name for the live production environment
+        PRODUCTION_ENVIRONMENT = 'Tunde_Ajayi'    // Identifier/name for the live production environment
     }
 
     // Define the sequence of execution stages in the CI/CD workflow
